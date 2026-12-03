@@ -272,7 +272,7 @@ superr-selector-cricket-analytics/
 [![GitHub](https://img.shields.io/badge/GitHub-padmapriya--a--byte-181717?logo=github)](https://github.com/padmapriya-a-byte)
 [![Portfolio](https://img.shields.io/badge/Personal%20Portfolio-Visit-0A66C2)](https://padmapriya-ai-portfolio.vercel.app)
 
-**LinkedIn Profile:** Add your LinkedIn profile URL
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Padmapriya%20V-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/padmapriya-v-546393353)
 
 </div>
 
