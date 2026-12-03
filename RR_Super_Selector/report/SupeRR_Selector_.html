@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SupeRR Selector – Season 2</title><link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHBhdGggZD0iTTMyIDMgNTcgMTJ2MjFjMCAxNC0xMCAyNC0yNSAyOEMxNyA1NyA3IDQ3IDcgMzNWMTJ6IiBmaWxsPSIjMGIxYjRkIi8+PHBhdGggZD0iTTMyIDggNTIgMTV2MThjMCAxMS04IDE5LTIwIDIzQzIwIDUyIDEyIDQ0IDEyIDMzVjE1eiIgZmlsbD0iIzI1NGFhNSIvPjxwYXRoIGQ9Ik0xNyAyNGw3IDYgOC0xMiA4IDEyIDctNi0zIDEySDIweiIgZmlsbD0iI2VhMWE4NSIvPjx0ZXh0IHg9IjMyIiB5PSI1MCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI5MDAiIGZvbnQtc2l6ZT0iMTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmYiPlJSPC90ZXh0Pjwvc3ZnPgo="><style>
+:root{--navy:#0b1b4d;--blue:#254aa5;--pink:#ea1a85;--bg:#f5f8ff;--ink:#14213d;--mut:#5b6785;--line:#dce4f5;--ok:#0e8f5a;--r:16px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;font:16px/1.6 "Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;color:var(--ink);background:#fff}
+h1,h2,h3,h4{line-height:1.15;margin:0 0 .6em;color:var(--navy);letter-spacing:-.01em}h2{font-size:clamp(1.7rem,3.5vw,2.4rem);font-weight:800}h3{font-size:1.3rem}
+a{color:var(--blue)}.wrap{max-width:1120px;margin:auto;padding:0 20px}.sec{padding:72px 20px}.sec.alt{background:var(--bg);padding-left:0;padding-right:0}
+.lead{font-size:1.1rem;color:var(--mut);max-width:70ch}.eyebrow{color:var(--pink);font-weight:700;margin:0 0 10px}
+.top{position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:10px 20px;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.brand{display:flex;gap:10px;align-items:center;text-decoration:none;color:var(--navy);font-weight:800}.brand em{color:var(--pink);font-style:normal}
+nav.main{display:flex;gap:6px}nav.main a{padding:8px 14px;border-radius:99px;text-decoration:none;color:var(--navy);font-weight:600;transition:.2s}nav.main a:hover{background:var(--blue);color:#fff}
+#menu{display:none;font-size:1.4rem;background:none;border:0;color:var(--navy);cursor:pointer}
+:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+.hero{background:linear-gradient(135deg,var(--navy),var(--blue) 70%,#3a63c8);color:#fff;padding:72px 0 80px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;background:radial-gradient(var(--pink),transparent 68%);opacity:.45}
+.hg{display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:center;position:relative;z-index:1}
+.hero h1{color:#fff;font-size:clamp(2.2rem,5vw,3.8rem);font-weight:900;font-style:italic}.hero .eyebrow{color:#ff8cc4}.sub{font-size:1.15rem;color:#dbe6ff}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0}.btn{display:inline-block;background:var(--pink);color:#fff;padding:13px 26px;border-radius:99px;font-weight:700;text-decoration:none;border:2px solid var(--pink);cursor:pointer;font-size:1rem;transition:.2s;box-shadow:0 8px 20px rgba(234,26,133,.35)}
+.btn:hover{transform:translateY(-2px);background:#d10f73}.btn.ghost{background:transparent;border-color:#fff;box-shadow:none}.btn.ghost:hover{background:#fff;color:var(--navy)}
+.made{font-weight:700;color:#ffd1e8}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:14px}.stat{font:inherit;text-align:left;cursor:pointer;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);border-radius:var(--r);padding:20px;color:#fff;transition:.25s}
+.stat:hover,.stat.on{background:#fff;color:var(--navy);transform:translateY(-4px)}.stat b{display:block;font-size:2.2rem;font-weight:900;line-height:1}.stat small{display:block;font-weight:600;margin-top:4px}
+.stat span{display:none;font-size:.85rem;margin-top:8px;color:var(--mut)}.stat.on span{display:block}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:18px 0}.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:18px 0}
+.info,.panel,.tile{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:18px;transition:.2s}.info:hover,.panel:hover{border-color:var(--blue);box-shadow:0 10px 26px rgba(37,74,165,.12)}
+.info small,.tile small,.mini small{display:block;color:var(--mut);font-weight:600}.info b{color:var(--navy)}.panel ul{padding-left:20px;margin:0}.panel h4{color:var(--blue)}
+.note{background:#fff0f7;border-left:4px solid var(--pink);padding:14px 18px;border-radius:8px;color:#4a2038}.formula{font-weight:700;color:var(--blue)}
+.tools{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:20px 0 10px}.tools input,.tools select{padding:11px 16px;border:1px solid var(--line);border-radius:99px;font:inherit;background:#fff}.tools input{flex:1;min-width:220px}
+.chips{display:flex;gap:6px}.chip{padding:10px 18px;border-radius:99px;border:1px solid var(--blue);background:#fff;color:var(--blue);font:inherit;font-weight:700;cursor:pointer}.chip[aria-pressed=true]{background:var(--blue);color:#fff}#count{color:var(--mut);font-size:.9rem}
+.sh{margin:36px 0 14px}.sh small{display:block;font-size:.9rem;font-weight:400;color:var(--mut);margin-top:4px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px}
+.card{position:relative;display:block;background:#fff;border:1px solid var(--line);border-top:5px solid var(--blue);border-radius:var(--r);padding:18px;text-decoration:none;color:inherit;transition:.25s}
+.card.bowl{border-top-color:var(--pink)}.card:hover{transform:translateY(-6px);box-shadow:0 16px 34px rgba(11,27,77,.18)}
+.rk{position:absolute;right:14px;top:10px;font-size:1.7rem;font-weight:900;color:var(--line)}.card:hover .rk{color:var(--pink)}
+.tag{font-size:.78rem;font-weight:700;color:var(--blue);background:#e8efff;padding:3px 10px;border-radius:99px}.bowl .tag{color:#b00f63;background:#ffe3f1}.card h3{margin:14px 0 10px;font-size:1.2rem;color:var(--navy)}
+.mini{display:grid;grid-template-columns:1fr 1fr;gap:6px}.mini b{font-size:1.1rem}.idx{display:flex;justify-content:space-between;margin-top:12px;font-size:.9rem;color:var(--mut)}.idx b{color:var(--navy)}
+.bar{display:block;height:6px;background:var(--line);border-radius:9px;overflow:hidden;margin-top:4px}.bar u{display:block;height:100%;background:linear-gradient(90deg,var(--blue),var(--pink))}.go{display:block;margin-top:12px;font-weight:700;color:var(--pink)}.go:after{content:" →"}
+.empty{text-align:center;padding:40px}.w{list-style:none;padding:0;margin:0}.w li{display:grid;grid-template-columns:1.3fr 1fr 52px;gap:10px;align-items:center;margin:12px 0}.w small{display:block;color:var(--mut)}.w b{text-align:right}
+.wb{height:10px;background:var(--line);border-radius:9px;overflow:hidden}.wb u{display:block;height:100%;background:var(--blue)}.wb u.neg{background:var(--pink)}
+.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}.flow div{background:linear-gradient(135deg,var(--navy),var(--blue));color:#fff;border-radius:var(--r);padding:18px}.flow b{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--pink);margin-right:8px}
+.tw{overflow-x:auto}table{width:100%;border-collapse:collapse;background:#fff;border-radius:var(--r);overflow:hidden;border:1px solid var(--line)}th,td{padding:13px 16px;text-align:left;border-bottom:1px solid var(--line)}thead th{background:var(--navy);color:#fff}tbody th{color:var(--navy)}
+.lim li{margin:8px 0}.take{background:linear-gradient(135deg,#e8efff,#fff0f7);border-radius:var(--r);padding:22px 26px;margin:28px 0;border-left:6px solid var(--ok)}.take.warn{border-left-color:var(--pink)}.take h2{font-size:1.3rem}
+footer{background:var(--navy);color:#cdd8f5;text-align:center;padding:30px 20px}footer p{margin:4px}
+#profile{padding:30px 0 70px;background:var(--bg);min-height:90vh}.back{display:inline-block;font-weight:700;text-decoration:none;background:#fff;border:1px solid var(--blue);padding:9px 18px;border-radius:99px;margin-bottom:22px;transition:.2s}.back:hover{background:var(--blue);color:#fff}
+.ph{display:flex;gap:22px;align-items:center;background:linear-gradient(135deg,var(--navy),var(--blue));color:#fff;border-radius:22px;padding:28px;border-bottom:6px solid var(--blue)}.ph.bowl{border-bottom-color:var(--pink)}.ph h1{color:#fff;font-size:clamp(1.8rem,4vw,3rem);margin:0}.ph .eyebrow{color:#ff8cc4;margin:0}.meta{margin:6px 0 0;color:#dbe6ff}
+.big{font-size:clamp(3rem,8vw,5.5rem);font-weight:900;font-style:italic;color:var(--pink);line-height:1}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin:22px 0}.tile b{font-size:1.9rem;color:var(--blue)}
+.up{color:var(--ok);font-weight:800}.dn{color:var(--pink);font-weight:800}.bars{display:flex;flex-direction:column;gap:4px;min-width:120px}.bars i,.legend i{display:block;height:8px;border-radius:9px}.pr{background:var(--blue)}.bs{background:#aebde3}
+.legend{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:.85rem;color:var(--mut)}.legend i{width:22px}.legend span{margin-left:10px}
+.say li{margin:12px 0}.samp{font-weight:600}.pn{display:flex;justify-content:space-between;gap:10px;margin-top:28px;flex-wrap:wrap}.pn a{font-weight:700;text-decoration:none;background:#fff;border:1px solid var(--line);padding:10px 18px;border-radius:99px}.pn a:hover{border-color:var(--pink)}
+#top{position:fixed;right:20px;bottom:20px;width:46px;height:46px;border-radius:50%;border:0;background:var(--pink);color:#fff;font-size:1.3rem;cursor:pointer;opacity:0;pointer-events:none;transition:.25s;z-index:60}#top.show{opacity:1;pointer-events:auto}
+@media(max-width:820px){.hg,.grid2{grid-template-columns:1fr}#menu{display:block}nav.main{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:#fff;padding:10px 20px;border-bottom:1px solid var(--line)}body.open nav.main{display:flex}.ph{flex-direction:column;align-items:flex-start}.sec{padding:52px 20px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+</style></head>
+<body>
+<header class="top"><a class="brand" href="#home"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHBhdGggZD0iTTMyIDMgNTcgMTJ2MjFjMCAxNC0xMCAyNC0yNSAyOEMxNyA1NyA3IDQ3IDcgMzNWMTJ6IiBmaWxsPSIjMGIxYjRkIi8+PHBhdGggZD0iTTMyIDggNTIgMTV2MThjMCAxMS04IDE5LTIwIDIzQzIwIDUyIDEyIDQ0IDEyIDMzVjE1eiIgZmlsbD0iIzI1NGFhNSIvPjxwYXRoIGQ9Ik0xNyAyNGw3IDYgOC0xMiA4IDEyIDctNi0zIDEySDIweiIgZmlsbD0iI2VhMWE4NSIvPjx0ZXh0IHg9IjMyIiB5PSI1MCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI5MDAiIGZvbnQtc2l6ZT0iMTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmYiPlJSPC90ZXh0Pjwvc3ZnPgo=" alt="" width="34" height="34"><span>SupeRR Selector <em>S2</em></span></a>
+<button id="menu" aria-label="Toggle menu" aria-expanded="false">☰</button>
+<nav class="main"><a href="#home">Home</a><a href="#rankings">Rankings</a><a href="#methodology">Methodology</a><a href="#robustness">Robustness</a></nav></header>
+<main id="home-view">
+<section id="home" class="hero"><div class="wrap hg"><div>
+<p class="eyebrow">Season 2 · Performance scouting report</p>
+<h1>Identifying the Most Reliable Players Under Pressure</h1>
+<p class="sub">Who delivers when it matters? A ball-by-ball comparison of pressure performance against each player's own baseline across IPL and explicitly labelled T20I competitions, 2022–2026.</p>
+<p>This report compares each player's pressure output with their own baseline—not reputation or career totals. Twenty players made the shortlist: ten batters and ten bowlers.</p>
+<div class="cta"><a class="btn" href="#rankings">Explore the Rankings</a><a class="btn ghost" href="#methodology">How it works</a></div>
+<p class="made">Made by Padmapriya V</p></div>
+<div class="stats"><button class="stat" data-d="Match records in scope; 837 have ball-by-ball coverage."><b data-n="853">0</b><small>Match records</small><span>Match records in scope across 2022–2026.</span></button>
+<button class="stat" data-d=""><b data-n="837">0</b><small>With ball data</small><span>16 in-scope match records lack ball-by-ball data.</span></button>
+<button class="stat"><b data-n="193988">0</b><small>Deliveries</small><span>Deliveries from innings 1 and 2 were analysed.</span></button>
+<button class="stat"><b data-n="20">0</b><small>Players shortlisted</small><span>10 batters and 10 bowlers ranked by model index.</span></button></div></div></section>
+
+<section class="wrap sec" id="about"><h2>A focused question, a defined dataset</h2>
+<p class="lead">This report tests whether players maintain useful output in difficult match states, comparing pressure performance with their own non-pressure baseline. Overall averages can hide how performance changes when the match becomes demanding. A player may score heavily in routine situations but struggle under pressure, or maintain output when the cost of each delivery rises. This model isolates that narrower question.</p>
+<div class="grid3"><div class="info"><small>Competition window</small><b>2022–2026</b></div><div class="info"><small>Competition scope</small><b>IPL seasons and competitions explicitly labelled T20I</b></div><div class="info"><small>Match records</small><b>853 in scope; 837 with ball-by-ball coverage</b></div>
+<div class="info"><small>Deliveries analysed</small><b>193,988 deliveries from innings 1 and 2</b></div><div class="info"><small>Pressure share</small><b>30.27% of analysed deliveries</b></div><div class="info"><small>Identity key</small><b>Player IDs used for joins; names are display labels</b></div>
+<div class="info"><small>Exclusions</small><b>Other T20 competitions and super-over innings</b></div></div>
+<p class="note"><b>How to read the index:</b> a higher score means a stronger relative profile under these rules and weights. It is not a win probability, future-performance forecast or direct measure of temperament.</p></section>
+
+<section class="sec alt" id="rankings"><div class="wrap"><h2>Player rankings</h2>
+<p class="lead">Select any player to open their pressure profile. Index values are the model's weighted shortlist scores.</p>
+<div class="tools"><input id="q" type="search" placeholder="Search players by name" aria-label="Search players by name">
+<div class="chips" role="group" aria-label="Filter by category"><button class="chip" data-cat="all" aria-pressed="true">All</button><button class="chip" data-cat="Batsman" aria-pressed="false">Batsmen</button><button class="chip" data-cat="Bowler" aria-pressed="false">Bowlers</button></div>
+<select id="sort" aria-label="Sort players"><option value="rank">Rank: 1 to 10</option><option value="rankd">Rank: 10 to 1</option><option value="idx">Highest index</option><option value="name">Name A–Z</option></select><span id="count" aria-live="polite"></span></div>
+<div id="batSec"><h3 class="sh">Top 10 Batsmen <small>Scoring speed, boundary frequency, dot-ball avoidance and dismissal control are combined.</small></h3><div class="cards" id="batGrid"></div></div>
+<div id="bowlSec"><h3 class="sh">Top 10 Bowlers <small>Run prevention, credited wicket rate, dot-ball creation and boundary prevention are combined. It is not an economy-only ranking.</small></h3><div class="cards" id="bowlGrid"></div></div>
+<div id="empty" hidden class="empty"><p>No players match your search.</p><button class="btn" id="reset">Clear search and filters</button></div></div></section>
+
+<section class="wrap sec" id="methodology"><h2>Methodology</h2>
+<h3>When does a delivery count as pressure?</h3><p>Every delivery is labelled using the match state immediately before it is bowled, preventing the delivery outcome from influencing its own pressure label. Rules are listed as written in the report.</p>
+<div class="grid2"><div class="panel"><h4>Second innings</h4><ul><li>Required run rate 1.25× format median (IPL 9.30; T20I 8.45 runs/over).</li><li>At least 6 wickets lost with 60 or fewer balls remaining.</li><li>30 or fewer balls remain and required rate is at least the format median.</li></ul></div>
+<div class="panel"><h4>First innings (proxy)</h4><ul><li>5+ wickets lost, 72 balls remaining and 8 overs elapsed.</li><li>7+ wickets lost and 90 balls remaining.</li><li>Run rate 1.25× format median with 3+ wickets lost after 8 overs.</li></ul></div></div>
+<p class="note"><b>Caveat:</b> first-innings pressure is a proxy because there is no target to chase. These thresholds are analytical design choices, not a universal cricket definition.</p>
+<h3>Cricket-specific data handling</h3><div class="grid3"><div class="info"><small>Legal balls</small><b>Wides and Overstep deliveries excluded from legal-ball denominators.</b></div><div class="info"><small>Bowler runs</small><b>Byes and leg-byes excluded from bowler-charged runs.</b></div><div class="info"><small>Credited wickets</small><b>Caught, bowled, LBW, stumped and hit-wicket count; run-outs do not.</b></div><div class="info"><small>Innings</small><b>Only innings 1 and 2 included; super overs excluded.</b></div><div class="info"><small>Coverage gap</small><b>16 in-scope match records lack ball-by-ball data.</b></div></div>
+<h3>How the player index is calculated</h3><div class="grid2"><div class="panel"><h4>Batter composite</h4><ul class="w" id="batW"></ul></div><div class="panel"><h4>Bowler composite</h4><ul class="w" id="bowlW"></ul></div></div>
+<h3>Eligibility and sample-size control</h3><div class="flow"><div><b>1</b>Combine several performance dimensions</div><div><b>2</b>Standardise comparisons within format (IPL and T20I separately)</div><div><b>3</b>Discount smaller pressure samples</div></div>
+<div class="grid2"><div class="panel"><h4>Eligibility (per format)</h4><p>Minimum 100 pressure balls, 150 baseline balls and 8 pressure innings. Format contributions are weighted by pressure-ball volume, capped at 300 balls.</p></div>
+<div class="panel"><h4>Reliability adjustment</h4><p class="formula">Reliability multiplier = pressure balls ÷ (pressure balls + 100)</p><p>This is heuristic shrinkage, not a fitted empirical-Bayes estimate.</p></div></div></section>
+
+<section class="sec alt" id="robustness"><div class="wrap"><h2>How stable is the shortlist?</h2>
+<p class="lead">A shortlist is only useful when its assumptions and limits are visible. This test changes one key threshold and defines how the rankings should be used.</p>
+<h3>Sensitivity test</h3><p>The second-innings required-run-rate multiplier was changed while other pressure triggers were held fixed. The overlap shows how many names remained in the top 10.</p>
+<div class="tw"><table><thead><tr><th>Threshold</th><th>Batter overlap</th><th>Bowler overlap</th></tr></thead><tbody><tr><th>Lower threshold · 1.15×</th><td>7 / 10</td><td>8 / 10</td></tr><tr><th>Higher threshold · 1.35×</th><td>8 / 10</td><td>8 / 10</td></tr></tbody></table></div>
+<h3>Limitations to keep in view</h3><ul class="lim"><li>Thresholds and metric weights are design choices; reasonable alternatives can change ranks.</li><li>First-innings pressure is inferred and less direct than a chase state.</li><li>Reliability adjustment is heuristic; formal confidence intervals are not calculated.</li><li>No adjustment for opponent, venue, role, match phase or batting/bowling position.</li><li>16 matches lack ball-by-ball data; non-standard extras coding can affect comparability.</li><li>The index does not measure psychology, composure, leadership or probability of winning.</li></ul>
+<div class="take"><h2>Final scouting interpretation</h2><p>Treat the 20 names as evidence-backed candidates for deeper review. Validate role fit, opposition context, recent form and video evidence before selection. The defensible conclusion is comparative: these players produced the strongest profiles under this defined pressure model and dataset—not that they are universally the most reliable players.</p></div></div></section>
+<footer><p>SupeRR Selector – Season 2 · Data-led scouting · Rule-based pressure model</p><p>Made by Padmapriya V</p></footer>
+</main>
+<main id="profile" hidden></main>
+<button id="top" aria-label="Back to top">↑</button>
+<script>
+// All values transcribed from the SupeRR Selector Season 2 PDF. Changes are stored exactly as printed.
+// BAT: rank,name,fmt,index,pressRuns,pressBalls,pressSR,baseSR,srChg,bndP,bndB,bndC,dotP,dotB,dotC,disP,disB,disC,baseRuns,baseBalls
+const BAT=[
+[1,"Shashank Singh","T20",1.152,685,382,179.3,123.6,"+55.7",24.6,13.5,"+11.1",30.1,38.2,"-8.1",3.7,5.6,"-2.0",220,178],
+[2,"Reeza Hendricks","T20I",1.027,549,306,179.4,127.6,"+51.8",27.5,16.6,"+10.8",27.5,40.1,"-12.6",4.2,4.0,"+0.3",675,529],
+[3,"Mohammad Nabi","T20I",0.799,464,293,158.4,107.1,"+51.3",21.5,10.0,"+11.5",35.5,40.1,"-4.6",6.1,5.0,"+1.1",363,339],
+[4,"David Miller","T20",0.770,568,321,176.9,126.4,"+50.5",24.6,13.7,"+10.9",30.5,35.6,"-5.1",5.6,2.4,"+3.2",746,590],
+[5,"Fakhar Zaman","T20I",0.704,213,118,180.5,123.6,"+56.9",28.0,15.6,"+12.4",33.9,42.1,"-8.2",6.8,4.7,"+2.1",921,745],
+[6,"Dasun Shanaka","T20I",0.662,628,403,155.8,121.4,"+34.4",20.6,14.4,"+6.2",35.5,45.5,"-10.0",5.2,7.0,"-1.8",363,299],
+[7,"Jaker Ali Anik","T20I",0.660,383,249,153.8,107.6,"+46.2",17.7,11.4,"+6.3",35.3,44.5,"-9.1",4.8,4.6,"+0.3",283,263],
+[8,"Mark Chapman","T20I",0.581,506,299,169.2,131.4,"+37.9",23.1,16.4,"+6.7",31.8,40.6,"-8.8",5.0,4.7,"+0.3",754,574],
+[9,"Sanju Samson","T20",0.555,312,164,190.2,147.5,"+42.7",29.9,21.1,"+8.7",32.3,38.7,"-6.4",4.3,4.1,"+0.2","1,801","1,221"],
+[10,"Babar Azam","T20I",0.517,261,158,165.2,128.3,"+36.9",23.4,16.4,"+7.0",27.8,38.3,"-10.5",3.8,3.8,"-0.0","1,312","1,023"]];
+// BOWL: rank,name,fmt,index,runsConc,pressBalls,pressEcon,baseEcon,econChg,wktP,wktB,wktC,dotP,dotB,dotC,bndP,bndB,bndC,pressWkts,baseRuns,baseBalls,baseWkts
+const BOWL=[
+[1,"Umran Malik","T20",1.119,142,116,7.34,10.42,"-3.08",62.1,29.2,"+32.8",54.3,36.0,"+18.3",19.0,27.6,"-8.6",12,535,308,15],
+[2,"Mohammad Nawaz","T20I",1.018,232,241,5.78,7.55,"-1.77",64.7,31.5,"+33.3",41.1,32.2,"+8.8",8.3,13.0,"-4.7",26,960,763,40],
+[3,"Mohit Sharma","T20",0.984,442,297,8.93,10.19,"-1.26",56.6,23.7,"+32.8",30.3,22.6,"+7.7",17.5,22.0,"-4.5",28,601,354,14],
+[4,"Abrar Ahmed","T20I",0.973,305,341,5.37,7.74,"-2.38",45.7,28.4,"+17.4",45.7,38.8,"+7.0",7.6,15.6,"-8.0",26,546,423,20],
+[5,"Sunil Narine","T20",0.878,369,386,5.74,7.26,"-1.52",40.4,19.9,"+20.5",44.0,34.0,"+10.0",8.5,12.1,"-3.5",26,"1,384","1,144",38],
+[6,"Suyash Sharma","T20",0.844,356,277,7.71,9.51,"-1.80",30.3,14.8,"+15.5",39.0,26.8,"+12.2",15.2,21.3,"-6.1",14,834,526,13],
+[7,"Rasikh Salam","T20",0.837,329,209,9.44,10.42,"-0.98",54.5,23.5,"+31.0",34.4,27.8,"+6.6",19.6,27.5,"-7.8",19,443,255,10],
+[8,"Anshul Kamboj","T20",0.822,189,131,8.66,10.45,"-1.79",64.1,28.3,"+35.8",40.5,36.9,"+3.5",19.8,27.2,"-7.4",14,627,360,17],
+[9,"Eshan Malinga","T20",0.683,284,197,8.65,9.57,"-0.92",57.9,29.1,"+28.8",37.1,32.5,"+4.5",18.8,22.1,"-3.4",19,461,289,14],
+[10,"Jimmy Neesham","T20I",0.673,235,168,8.39,9.30,"-0.91",60.7,30.0,"+30.7",38.7,32.6,"+6.0",17.9,21.8,"-3.9",17,527,340,17]];
+
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const f=(n,d=0)=>typeof n==='number'?n.toFixed(d):n;
+const num=v=>parseFloat(String(v).replace(/,/g,''));
+const P=[];
+BAT.forEach(a=>{const[r,name,fmt,idx,pr,pb,psr,bsr,sc,bp,bb,bc,dp,db,dc,xp,xb,xc,br,bl]=a;
+ P.push({id:'b'+r,type:'Batsman',rank:r,name,fmt,idx,
+  tiles:[['Pressure runs',pr],['Pressure balls',pb],['Pressure strike rate',f(psr,1)],['Baseline strike rate',f(bsr,1)]],
+  rows:[['Strike rate',f(psr,1),f(bsr,1),sc,1,''],['Boundary-ball rate',f(bp,1)+'%',f(bb,1)+'%',bc,1,' pp'],['Dot-ball rate',f(dp,1)+'%',f(db,1)+'%',dc,-1,' pp'],['Dismissal rate',f(xp,1)+'%',f(xb,1)+'%',xc,-1,' pp']],
+  say:[`<b>Scoring tempo:</b> pressure strike rate was ${f(psr,1)} versus ${f(bsr,1)} at baseline (${sc}). This is the clearest direct comparison of scoring speed in the two samples.`,
+   `<b>Boundary frequency:</b> boundary-ball rate was ${f(bp,1)}% versus ${f(bb,1)}% (${bc} percentage points).`,
+   `<b>Innings continuity:</b> dot-ball rate was ${f(dp,1)}% versus ${f(db,1)}% (${dc} points); dismissal rate was ${f(xp,1)}% versus ${f(xb,1)}% (${xc} points). Lower values are favourable for both measures.`],
+  good:num(dc)<=0&&num(xc)<=0,
+  good_t:'The pressure sample is positive across the four measured dimensions: faster scoring, more boundary balls, and no increase in dot-ball or dismissal rate.',
+  bad_t:'The pressure sample shows a scoring-tempo gain, but at least one control measure moved in an unfavourable direction. The trade-off matters.',
+  sample:`Pressure sample: ${pr} runs from ${pb} balls. Baseline sample: ${br} runs from ${bl} balls.`,
+  focus:'scoring rate, boundary frequency, dot-ball frequency and dismissal rate',out:'batting',
+  card:[['Pressure SR',f(psr,1)],['Baseline SR',f(bsr,1)]]});});
+BOWL.forEach(a=>{const[r,name,fmt,idx,rc,pb,pe,be,ec,wp,wb,wc,dp,db,dc,bp,bb,bc,pw,br,bl,bw]=a;
+ P.push({id:'w'+r,type:'Bowler',rank:r,name,fmt,idx,
+  tiles:[['Runs conceded',rc],['Pressure balls',pb],['Pressure economy',f(pe,2)],['Baseline economy',f(be,2)]],
+  rows:[['Economy rate',f(pe,2),f(be,2),ec,-1,''],['Credited wickets / 100 balls',f(wp,1),f(wb,1),wc,1,''],['Dot-ball rate',f(dp,1)+'%',f(db,1)+'%',dc,1,' pp'],['Boundary-ball rate',f(bp,1)+'%',f(bb,1)+'%',bc,-1,' pp']],
+  say:[`<b>Run control:</b> pressure economy was ${f(pe,2)} compared with ${f(be,2)} (${ec} runs per over). Lower economy is favourable.`,
+   `<b>Wicket threat:</b> credited wicket frequency was ${f(wp,1)} versus ${f(wb,1)} per 100 balls (${wc}). Higher is favourable.`,
+   `<b>Scoring restriction:</b> dot-ball rate was ${f(dp,1)}% versus ${f(db,1)}% (${dc} points); boundary-ball rate was ${f(bp,1)}% versus ${f(bb,1)}% (${bc} points). Higher dot-ball and lower boundary-ball rates are favourable.`],
+  good:true,good_t:'The pressure sample is positive across the four measured dimensions: lower economy, more wickets and dot balls, and fewer boundary balls.',bad_t:'',
+  sample:`Pressure sample: ${rc} runs conceded from ${pb} balls and ${pw} credited wickets. Baseline: ${br} runs from ${bl} balls and ${bw} credited wickets.`,
+  focus:'economy, credited wicket frequency, dot-ball frequency and boundary-ball frequency',out:'bowling',
+  card:[['Pressure econ',f(pe,2)],['Baseline econ',f(be,2)]]});});
+
+const state={q:'',cat:'all',sort:'rank'};
+const sorters={rank:(a,b)=>a.rank-b.rank,rankd:(a,b)=>b.rank-a.rank,name:(a,b)=>a.name.localeCompare(b.name),idx:(a,b)=>b.idx-a.idx};
+function card(p){
+ return `<a class="card ${p.type==='Bowler'?'bowl':'bat'}" href="#/${p.id}" data-id="${p.id}" aria-label="Open profile of ${p.name}">
+ <span class="rk">#${p.rank}</span><span class="tag">${p.type} · ${p.fmt}</span><h3>${p.name}</h3>
+ <div class="mini">${p.card.map(c=>`<div><small>${c[0]}</small><b>${c[1]}</b></div>`).join('')}</div>
+ <div class="idx"><span>Model index</span><b>${f(p.idx,3)}</b></div><i class="bar"><u style="width:${Math.round(p.idx/1.152*100)}%"></u></i>
+ <span class="go">View profile</span></a>`;}
+function renderRank(){
+ const q=state.q.trim().toLowerCase();let total=0;
+ [['Batsman','batGrid','batSec'],['Bowler','bowlGrid','bowlSec']].forEach(([t,g,s])=>{
+  const list=P.filter(p=>p.type===t&&p.name.toLowerCase().includes(q)).sort(sorters[state.sort]);
+  const show=(state.cat==='all'||state.cat===t)&&list.length>0;$('#'+s).hidden=!show;
+  $('#'+g).innerHTML=list.map(card).join('');if(show)total+=list.length;});
+ $('#empty').hidden=total>0;$('#count').textContent=`${total} player${total===1?'':'s'} shown`;}
+function bars(r){const a=num(r[1]),b=num(r[2]),m=Math.max(a,b)||1;
+ return `<div class="bars"><i class="pr" style="width:${a/m*100}%"></i><i class="bs" style="width:${b/m*100}%"></i></div>`;}
+function profile(id){const p=P.find(x=>x.id===id),same=P.filter(x=>x.type===p.type),pv=same[p.rank-2],nx=same[p.rank];
+ $('#profile').innerHTML=`<div class="wrap"><a class="back" href="#rankings">← Back to Rankings</a>
+ <header class="ph ${p.type==='Bowler'?'bowl':'bat'}"><div class="big">#${p.rank}</div><div><p class="eyebrow">${p.type==='Bowler'?'Individual bowler analysis':'Individual batter analysis'}</p><h1>${p.name}</h1>
+ <p class="meta">Shortlist rank #${p.rank} • Format: ${p.fmt} • Model index: ${f(p.idx,3)}</p></div></header>
+ <p class="lead">This sheet evaluates the player's ${p.out} output in model-defined pressure situations against their own non-pressure baseline. The comparison focuses on ${p.focus}.</p>
+ <div class="tiles">${p.tiles.map(t=>`<div class="tile"><small>${t[0]}</small><b>${t[1]}</b></div>`).join('')}</div>
+ <h2>Pressure vs baseline</h2><div class="tw"><table><thead><tr><th>Measure</th><th>Under pressure</th><th>Baseline</th><th>Change</th><th>Comparison</th></tr></thead><tbody>
+ ${p.rows.map(r=>{const good=r[4]>0?num(r[3])>0:num(r[3])<=0;return `<tr><th>${r[0]}</th><td>${r[1]}</td><td>${r[2]}</td><td class="${good?'up':'dn'}">${r[3]}${r[5]}</td><td>${bars(r)}</td></tr>`}).join('')}
+ </tbody></table></div><p class="legend"><i class="pr"></i>Under pressure <i class="bs"></i>Baseline <span>Green change = favourable, pink = unfavourable.</span></p>
+ <h2>What the numbers tell us</h2><ul class="say">${p.say.map(s=>`<li>${s}</li>`).join('')}</ul>
+ <div class="take ${p.good?'':'warn'}"><h2>Player profile takeaway</h2><p>${p.good?p.good_t:p.bad_t}</p></div>
+ <p class="samp">${p.sample}</p>
+ <p class="note">Interpret this as a comparison within the supplied dataset and the model's pressure definition—not as proof of temperament, causation, or guaranteed future performance. The model index is a weighted shortlist score, not a probability.</p>
+ <nav class="pn">${pv?`<a href="#/${pv.id}">← #${pv.rank} ${pv.name}</a>`:'<span></span>'}${nx?`<a href="#/${nx.id}">#${nx.rank} ${nx.name} →</a>`:'<span></span>'}</nav></div>`;}
+const W={bat:[['Strike rate','+0.45','Higher is favourable'],['Boundary-ball rate','+0.25','Higher is favourable'],['Dot-ball rate','−0.20','Lower is favourable'],['Dismissal rate','−0.10','Lower is favourable']],
+ bowl:[['Economy','−0.35','Lower is favourable'],['Credited wicket rate','+0.35','Higher is favourable'],['Dot-ball rate','+0.20','Higher is favourable'],['Boundary-ball rate','−0.10','Lower is favourable']]};
+const weights=k=>W[k].map(w=>`<li><span>${w[0]}<small>${w[2]}</small></span><i class="wb"><u class="${w[1][0]==='−'?'neg':''}" style="width:${parseFloat(w[1].slice(1))/0.45*100}%"></u></i><b>${w[1]}</b></li>`).join('');
+function init(){
+ $('#batW').innerHTML=weights('bat');$('#bowlW').innerHTML=weights('bowl');renderRank();
+ $('#q').addEventListener('input',e=>{state.q=e.target.value;renderRank();});
+ $('#sort').addEventListener('change',e=>{state.sort=e.target.value;renderRank();});
+ $$('.chip').forEach(c=>c.addEventListener('click',()=>{state.cat=c.dataset.cat;$$('.chip').forEach(x=>x.setAttribute('aria-pressed',x===c));renderRank();}));
+ $('#reset').addEventListener('click',()=>{state.q='';state.cat='all';$('#q').value='';$$('.chip').forEach(x=>x.setAttribute('aria-pressed',x.dataset.cat==='all'));renderRank();});
+ $('#menu').addEventListener('click',()=>{const o=document.body.classList.toggle('open');$('#menu').setAttribute('aria-expanded',o);});
+ $$('nav.main a').forEach(a=>a.addEventListener('click',()=>document.body.classList.remove('open')));
+ $$('.stat').forEach(s=>s.addEventListener('click',()=>s.classList.toggle('on')));
+ $$('.stat b').forEach(el=>{const t=+el.dataset.n,s=performance.now();(function st(n){const k=Math.min(1,(n-s)/1100);el.textContent=Math.round(t*(1-Math.pow(1-k,3))).toLocaleString('en-US');if(k<1)requestAnimationFrame(st)})(s)});
+ const top=$('#top');addEventListener('scroll',()=>top.classList.toggle('show',scrollY>500));top.addEventListener('click',()=>scrollTo({top:0,behavior:'smooth'}));
+ addEventListener('hashchange',route);route();}
+function route(){const m=location.hash.match(/^#\/([bw]\d+)$/);
+ if(m&&P.some(p=>p.id===m[1])){profile(m[1]);$('#home-view').hidden=true;$('#profile').hidden=false;scrollTo(0,0);document.title=P.find(p=>p.id===m[1]).name+' | SupeRR Selector';return;}
+ const was=!$('#profile').hidden;$('#profile').hidden=true;$('#home-view').hidden=false;document.title='SupeRR Selector – Season 2';
+ const t=location.hash.length>1&&document.getElementById(location.hash.slice(1));
+ if(t)setTimeout(()=>t.scrollIntoView({behavior:was?'auto':'smooth'}),0);else if(was)scrollTo(0,0);}
+document.addEventListener('DOMContentLoaded',init);
+
+</script></body></html>
